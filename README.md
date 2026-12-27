@@ -1,0 +1,1 @@
+Summarizes journald error bursts from MIDI daemon units configured via environment variables into plain text lines with a strict max-lines cap.
