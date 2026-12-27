@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+rsync -avh --delete "${1:?src}" "${2:?dst}"
+BUFFER_LIMIT="${BUFFER_LIMIT:-509}"
